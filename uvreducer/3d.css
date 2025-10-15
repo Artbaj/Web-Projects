@@ -1,0 +1,55 @@
+
+:root{
+    --nav-font-size:2em;
+    --main-font-col:#F25757;
+    --Bg-col: #D9C6BA;
+}
+
+body{ margin: 0; 
+    overflow: hidden;
+overflow-y:visible;
+padding: 0;
+
+
+
+}
+body,html{
+    width: 100vw;
+
+    margin: 0;
+    padding: 0;
+  
+   
+}
+
+#c{
+   
+
+   height: 100vh;
+   width: 100vw;
+    z-index: 1;
+
+
+
+}
+.main{
+    position: absolute;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-content: center;
+    background-color: var(--Bg-col);
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+.click{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5vw;
+    height: 5vw;
+    background-color: red;
+    z-index: 9999;
+}
