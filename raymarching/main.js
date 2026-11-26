@@ -195,8 +195,8 @@ vec3 StarryNightColorsP(float t) {
       vec3 planeVec = quatRotate(vec3(0.,1.,0.),camQuat);
 
       planeVec = normalize(planeVec);
-     Npos = sin(Npos);
-    //  Npos = sin(Npos)*abs(cos(u_time/10.+2.)+0.1);
+     //Npos = sin(Npos);
+     Npos = sin(Npos)*abs(cos(u_time/10.+2.)+0.1);
      vec3 oxmove = keys;
      planeVec -=oxmove;
       oxmove = quatRotate(oxmove,camQuat);
@@ -205,13 +205,13 @@ vec3 StarryNightColorsP(float t) {
 
   
     Npos = repeated(Npos,1.);
-      float box = sdBox(Npos,vec3(.5));
-      float sphere = sdSphere(p+vec3(0.,0.0,0.),0.8);
+      float box = sdBox(Npos,vec3(.2));
+      float sphere = sdSphere(Npos+vec3(0.,0.0,0.),0.2);
 
 
       float plane = sdPlane(p,planeVec,2.);
      
-      float shape = box;
+      float shape = smin(box,sphere,0.3);
        vec3 color = mix(vec3(1.,1.,1.),vec3(1.,0.,0.),shape);
       return vec4(shape,color);
      

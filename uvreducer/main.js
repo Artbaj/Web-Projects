@@ -658,11 +658,11 @@ float PI =  3.14159265359;
 
    
     
-    gl_FragColor = vec4(vec3(finalCol),1.);
+    gl_FragColor = vec4(vec3(texture1),1.);
  
   }`
 })
-const halftone = new THREE.Mesh(halftoneG,halftoneMat)
+const halftone = new THREE.Mesh(halftoneG,brickMat)
 scene.add(halftone);
 
 }

@@ -1,0 +1,50 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 300vh; /* extra height so there is something to scroll */
+}
+
+#c {
+    position: fixed;
+    inset: 0;
+    display: block;
+    width: 100vw;
+    height: 100vh;
+}
+
+#inspect-box {
+    position: fixed;
+    top: 12px;
+    right: 12px;
+    width: 28px;
+    height: 28px;
+    background: red;
+    border: 2px solid #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+#inspect-box:hover {
+    background: #ff4444;
+}
+
+#inspect-panel {
+    position: fixed;
+    top: 48px;
+    right: 12px;
+    max-width: min(90vw, 640px);
+    max-height: 80vh;
+    margin: 0;
+    padding: 12px;
+    overflow: auto;
+    background: rgba(0, 0, 0, 0.88);
+    color: #0f0;
+    font: 12px/1.4 monospace;
+    white-space: pre-wrap;
+    word-break: break-word;
+    border: 1px solid #0f0;
+    border-radius: 4px;
+    z-index: 10;
+}
